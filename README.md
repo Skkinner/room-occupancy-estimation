@@ -1,6 +1,6 @@
 # Is Anyone There? — AI-Assisted Emergency Occupancy Monitoring
 
-> **RESEARCH DEMO — NOT FOR LIFE-SAFETY DECISIONS / نموذج تجريبي — لا يُستخدم لاتخاذ قرارات سلامة الأرواح**
+> **RESEARCH DEMO — NOT FOR LIFE-SAFETY DECISIONS / نموذج تجريبي — لا يُستخدم لاتخاذ قرارات سلامة الأرواح** 
 >
 > The model **missed ~62.59% of occupied readings** in its January evaluation session. An AI estimate can never
 > establish that a room is empty, safe, or evacuated. Every room requires physical verification under the
